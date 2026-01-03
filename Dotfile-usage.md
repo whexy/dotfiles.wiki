@@ -11,5 +11,6 @@ They can be built for multiple targets:
 To apply the settings on non-NixOS Linux machines:
 
 ```
+curl --proto '=https' --tlsv1.2 -sSf -L https://artifacts.nixos.org/experimental-installer | sh -s -- install
 nix run home-manager -- switch --flake github:whexy/dotfiles#whexy@linux
 ```
